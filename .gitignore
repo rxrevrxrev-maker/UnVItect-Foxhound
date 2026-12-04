@@ -1,0 +1,5 @@
+target/
+*.pdb
+*.log
+*.tmp
+unvitect-windows-x64/
